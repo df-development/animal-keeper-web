@@ -5,7 +5,7 @@ permalink: /datenschutz/
 ---
 # Datenschutzerklärung für die App Animal Keeper
 
-*[English version below](#english)* · Stand: 24. Dezember 2026
+*[English version below](#english)* · Stand: 25. Dezember 2026
 
 ## 1. Verantwortlicher
 
@@ -25,6 +25,8 @@ E-Mail: [info@df-development.de](mailto:info@df-development.de)
 **Meldungen und Blockierungen:** Welche Sichtung du aus welchem Grund meldest und welche Nutzer du blockierst. Zweck ist der Schutz der Nutzer und das Entfernen unzulässiger Inhalte. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO sowie Art. 6 Abs. 1 lit. c DSGVO, soweit gesetzliche Pflichten bestehen. Gemeldete Nutzer erfahren nicht, wer gemeldet hat.
 
 **Textprüfung:** Benutzernamen und Texte werden automatisch mit einer Liste unzulässiger Begriffe abgeglichen und bei einem Treffer abgelehnt. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO.
+
+**Fotoprüfung:** Die App prüft Fotos vor dem Hochladen auf deinem Gerät darauf, ob Menschen zu sehen sind, und lehnt sie in diesem Fall ab. Für diese Prüfung wird das Foto nicht übertragen, und das Ergebnis wird nicht gespeichert. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO.
 
 **Technische Daten:** Beim Abruf fallen IP-Adresse, Zeitpunkt und Geräteangaben in Server-Protokollen an. Sie dienen Betrieb und Sicherheit. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO.
 
@@ -70,7 +72,7 @@ Ohne E-Mail-Adresse, Passwort und Benutzername ist kein Konto möglich. Alle and
 
 # Privacy policy for the Animal Keeper app
 
-Last updated: 24 December 2026. The German version is authoritative.
+Last updated: 25 December 2026. The German version is authoritative.
 
 ## 1. Controller
 
@@ -90,6 +92,8 @@ Email: [info@df-development.de](mailto:info@df-development.de)
 **Reports and blocks:** which sighting you report and why, and which users you block, to protect users and remove unacceptable content. Legal basis: Art. 6(1)(f) GDPR and, where legal obligations apply, Art. 6(1)(c) GDPR. Reported users are not told who reported them.
 
 **Text check:** usernames and texts are automatically compared with a list of unacceptable terms and rejected if they match. Legal basis: Art. 6(1)(f) GDPR.
+
+**Photo check:** before upload, the app checks on your device whether a photo shows people and rejects it if so. The photo is not transmitted for this check, and the result is not stored. Legal basis: Art. 6(1)(f) GDPR.
 
 **Technical data:** IP address, time and device details appear in server logs, for operation and security. Legal basis: Art. 6(1)(f) GDPR.
 
